@@ -21,25 +21,25 @@ namespace XUnitTestProject
 
         }
 
-        //[Fact]
-        //public void SUBTRACT_TWO_NUMBERS_RETURNS_DIFFIRENCE()
-        //{
-        //    Calculator calculator = new Calculator();
+        [Fact]
+        public void SUBTRACT_TWO_NUMBERS_RETURNS_DIFFIRENCE()
+        {
+            Calculator calculator = new Calculator();
 
-        //    var result = calculator.Substract(-1, 1);
+            var result = calculator.Substract(-1, 1);
 
-        //    Assert.Equal(0, result); // The actual result must be -2, we are intentionally failing it
-        //}
+            Assert.Equal(-2, result); 
+        }
 
-        //[Fact]
-        //public void MULTIPLY_TWO_NUMBERS_RETURNS_PRODUCT()
-        //{
-        //    Calculator calculator = new Calculator();
+        [Fact]
+        public void MULTIPLY_TWO_NUMBERS_RETURNS_PRODUCT()
+        {
+            Calculator calculator = new Calculator();
 
-        //    var result = calculator.Multiply(-1, calculator.Substract(-1, 1));
+            var result = calculator.Multiply(-1, calculator.Substract(-1, 1));
 
-        //    Assert.Equal(-2, result); // The actual result must be 2, we are intentionally failing it
-        //}
+            Assert.Equal(2, result);
+        }
 
 
         [Fact]
