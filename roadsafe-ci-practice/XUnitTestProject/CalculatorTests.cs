@@ -28,7 +28,7 @@ namespace XUnitTestProject
 
             var result = calculator.Substract(-1, 1);
 
-            Assert.Equal(0, result); // The actual result must be -2, we are intentionally failing it
+            Assert.Equal(-2, result); 
         }
 
         [Fact]
@@ -38,7 +38,7 @@ namespace XUnitTestProject
 
             var result = calculator.Multiply(-1, calculator.Substract(-1, 1));
 
-            Assert.Equal(-2, result); // The actual result must be 2, we are intentionally failing it
+            Assert.Equal(2, result);
         }
 
 
