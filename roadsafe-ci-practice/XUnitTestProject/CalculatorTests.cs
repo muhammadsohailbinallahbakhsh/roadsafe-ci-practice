@@ -42,15 +42,15 @@ namespace XUnitTestProject
         //}
 
 
-        //[Fact]
-        //public void DIVIDE_TWO_NUMBERS_RETURNS_DIVISONRESULT()
-        //{
-        //    Calculator calculator = new Calculator();
+        [Fact]
+        public void DIVIDE_TWO_NUMBERS_RETURNS_DIVISONRESULT()
+        {
+            Calculator calculator = new Calculator();
 
-        //    var result = calculator.Divide(100, 2);
+            var result = calculator.Divide(100, 2);
 
-        //    Assert.Equal(50, result);
-        //}
+            Assert.Equal(50, result);
+        }
 
     }
 }
