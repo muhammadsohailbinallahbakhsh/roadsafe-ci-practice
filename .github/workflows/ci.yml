@@ -1,11 +1,16 @@
 name: CI
 
+permissions:
+{}
+
 on:
   pull_request:
     branches: [main]
 
 jobs:
   build-and-test:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -27,3 +32,4 @@ jobs:
 
       - name: Test
         run: dotnet test --no-build
+
