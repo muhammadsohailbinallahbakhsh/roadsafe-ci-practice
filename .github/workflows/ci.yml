@@ -1,7 +1,6 @@
 name: CI
 
-permissions:
-{}
+permissions: {}
 
 on:
   pull_request:
